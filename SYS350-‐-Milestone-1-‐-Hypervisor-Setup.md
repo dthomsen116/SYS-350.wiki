@@ -9,11 +9,17 @@
 
 ### Physical Hardware
 
+- Use the physical server to boot ESXI from a USB
+
+- Follow the steps from the lab documentation to configure the device with no major issues. 
+
+- Access the ESXI webpage from the IP used during configuration and follow lab documentation to get the pfsense firewall and Xubuntu mgmt machines up and running.  
 
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
 
+[![image](https://github.com/dthomsen116/SYS-350/assets/71229951/ff94b2f3-ea8d-4058-b596-2bdc08f35a4a)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 
 ## Troubles Encountered
