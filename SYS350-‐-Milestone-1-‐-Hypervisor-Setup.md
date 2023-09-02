@@ -8,9 +8,13 @@
 **Document any notes that were taken while working on the assignment.**
 
 ### Lab Docs
+
 - [Milestone 1 - Hypervisor Setup](https://github.com/dthomsen116/SYS-350/blob/main/Week%201/SYS350%20-%20Milestone%201%20-%20Hypervisor%20Setup%20-%20FA23.pdf)
+
 - [mgmt](https://github.com/dthomsen116/SYS-350/blob/main/Week%201/mgmt1.pdf)
+
 - [pfsense](https://github.com/dthomsen116/SYS-350/blob/main/Week%201/pf.pdf)
+
 - [vSwitch](https://github.com/dthomsen116/SYS-350/blob/main/Week%201/vSwitch.pdf)
 
 ### Physical Hardware
