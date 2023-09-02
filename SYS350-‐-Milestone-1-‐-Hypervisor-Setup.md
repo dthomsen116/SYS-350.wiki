@@ -19,8 +19,9 @@
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
 
-[![image](https://github.com/dthomsen116/SYS-350/assets/71229951/ff94b2f3-ea8d-4058-b596-2bdc08f35a4a)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/ff94b2f3-ea8d-4058-b596-2bdc08f35a4a)
 
+### Sure hope it meets this standard!
 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
