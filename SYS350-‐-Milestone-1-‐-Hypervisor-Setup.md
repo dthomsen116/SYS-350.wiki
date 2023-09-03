@@ -46,6 +46,16 @@ When connecting to the ESXI from my home computer, I ran into an issue with the 
 ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/0bea01ae-68b5-4c4c-875e-60b27ea65494)
 
 
+### DNS not working properly
+
+I configured the DNS on ESXI and I was unable to connect to the new domain.
+
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/0d0ab31d-8a29-43db-b087-16702d046c33)
+
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/c7079c4c-1073-4e79-81c5-b1cd2b2ab6b6)
+
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/60d151ca-5c86-4aca-8825-2d7324b5933f)
+
 
 
 ## Further Questions
