@@ -19,11 +19,41 @@
 
 This was relatively straight-forward, with only a few hiccups along the way.
 
-- Enable SSH within the _Host Settings_ 
+- Enable SSH within the _Host Settings_ and ssh into the ESXI server from mgmt
 
 - Use the wget command to download the ISOs from the local data servers
 > `wget http://[SERVER]/[FILENAME]` 
 
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/109ee111-46a2-494f-9b05-ccfda08942ab)
+
+### Step 2: Set up the Windows Server AD box -- `ad-350-david`
+
+- Set up using sysprep by pressing `ctrl+shift+F3` 
+
+- Open Powershell adjacent to the sysprep window and edit the config using `sconfig`
+> Follow Lab Docs for the config and next following steps
+
+- Install SSH and VMWare tools, then power off, change network and CDROM, then take a BASE snapshot
+
+#### Networking
+ 
+```
+IP:  10.0.17.4/24
+ 
+GW: 10.0.17.2
+ 
+Initial DNS: 10.0.17.2
+ 
+Hostname: ad350-david
+ 
+Domain Name: david.local 
+```
+
+- Create named admin users
+
+- Create A+PTR records for fw, mgmt, ad350 (and vcenter later, just noting it here)
+
+### Step 3: VCenter Installation & Licensing
 
 ### Lab Docs
 
