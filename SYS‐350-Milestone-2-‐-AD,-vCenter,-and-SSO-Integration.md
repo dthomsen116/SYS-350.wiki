@@ -114,5 +114,5 @@ I kept recieving this error when logging into the root account, and was struggli
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
 
-
+The DNS for my super16 address is still not working. Is this an issue on my end or is it something behind the scenes causing this issue?
 
