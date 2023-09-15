@@ -55,6 +55,24 @@ Domain Name: david.local
 
 ### Step 3: VCenter Installation & Licensing
 
+- Create DNS records for esxi as well as vcenter
+
+- Mount the installer by navigating to the correct directory and running the `./install` command
+
+- Go through installer and reboot
+
+- Update Vcenter and wait for the install (Log into the vcenter admin server (same address at :5480))
+
+- Login using the administrator credentials
+
+- Create Data center and set up licensing
+
+### Step 4: SSO Integration
+
+This was all very simple and was just following the video posted above.
+
+
+
 ### Lab Docs
 
 - [Milestone Two Lab Documentation](https://github.com/dthomsen116/SYS-350/blob/main/Week%202/Milestone%202%20-%20AD%2C%20vCenter%2C%20and%20SSO%20Integration%20FA23.pdf)
@@ -73,6 +91,24 @@ Domain Name: david.local
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
 
+### Its always DNS...
+
+![](https://cdn.discordapp.com/attachments/882322262408179715/1151959673138843648/image.png)
+
+Had issues trying to set up the DNS, was able to ping the IP address, but was unable to access vcenter through the DNS address
+
+![](https://cdn.discordapp.com/attachments/882322262408179715/1151963796487819355/image.png)
+
+### Solution - I had to update the `nameserver` in /etc/resolv.conf as it was pointing at the wrong address. 
+
+
+### Login Struggles
+
+![unnamed](https://github.com/dthomsen116/SYS-350/assets/71229951/874e6bc4-f1b7-48cb-b924-7bf4c22ad114)
+
+I kept recieving this error when logging into the root account, and was struggling to figure out where I had gone wrong, because everything else was working. 
+
+### Solution - I was using the wrong username and instead of `root` I was meant to use `administrator@vsphere.local`
 
 
 ## Further Questions
