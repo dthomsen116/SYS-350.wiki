@@ -4,6 +4,11 @@
 
 💡In Milestone 2, we are going to attempt to complete all of the typically slow housekeeping procedures such as AD installation, vCenter installation & update, and licensing that are a necessary part of our enterprise. Be prepared to kick off a task, get a cup or two of coffee, walk the dog, do some journaling. Come back to the console every 15 minutes to interact as necessary to complete the long running process you are working on. It is imperative you have this lab complete before the next milestone begins.
 
+
+## Lab Document
+
+- [Milestone Two Lab Documentation](https://github.com/dthomsen116/SYS-350/blob/main/Week%202/Milestone%202%20-%20AD%2C%20vCenter%2C%20and%20SSO%20Integration%20FA23.pdf)
+
 ## References (or links included in the lab documentation)
 
 * [Vsphere installation guide](https://docs.vmware.com/en/VMware-vSphere/7.0/vsphere-vcenter-server-703-installation-guide.pdf)
@@ -71,11 +76,6 @@ Domain Name: david.local
 
 This was all very simple and was just following the video posted above.
 
-
-
-### Lab Docs
-
-- [Milestone Two Lab Documentation](https://github.com/dthomsen116/SYS-350/blob/main/Week%202/Milestone%202%20-%20AD%2C%20vCenter%2C%20and%20SSO%20Integration%20FA23.pdf)
 
 
 ### Physical Hardware
