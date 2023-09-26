@@ -85,6 +85,7 @@ I found this infographic that was a pretty accurate depiction of the goal of thi
 >> ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/b8fb4fa6-1c7f-4326-8d30-e6d150fd3813)
 
 >> A NOTE: within the setup for setting up a new host, is the following options which had given me issues when leaving it selected. Other than that small bump, everything went smoothly here 
+
 >> ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/817a72c5-c27a-436f-973f-2f0c474a49de)
 
 ---
