@@ -93,46 +93,51 @@ I found this infographic that was a pretty accurate depiction of the goal of thi
 > ## Part Two - Templates (convert VM to Template- then Clone)
 
 
+>> ### Step 1: Configure DHCP on your 350-Internal Network
+>> I did this within pfsense and it was as simple as enabling DHCP, then setting the pool for the addresses to be used. 
+>> ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/373a3a34-9014-4c02-b78f-ea4d461ff441)
+
+>> ### Step 2: Create an Ubuntu VM
+>> This is straightforward and explained in the lab documentations
+
+>> ### Step 3: Conversion of VM to a template
+>> This was relatively simple once I was able to figure out the correct inputs to create the templetes.
+>> The first step after the creation of the VM is to create a VM Customization Specification. This is the set up for the configuration of VMs created with the template. 
+>> ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/529ce211-b6ba-4f0e-a969-ed4ba1fd345e)
+
+>> ### Step 4: Create New VM from Template
+>> The next step is to make the actual template of the VM. This is done simply by right clicking the host and selecting Template >> Convert to Template
+>> ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/c5150c04-6f80-407c-8d23-00d94aca4532)
+
+>> These steps are relatively simple and require a hostname and basic VM setup.
+>> ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/62ebcd00-2f2c-49aa-8816-d48605675d16)
+>> ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/d533c83d-88bb-48f8-aa4d-787af9886e19)
+
+>> ## Step 5: Create a Rocky VM -> Template -> Cloned VM
+>> This was the same exact process as the last step with a different OS.
+>> To check that both of these templates were created properly, I wanted to make sure that they have IP addresses that.
+>> ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/e2ba692b-8b94-473a-83f8-38843504dae3)
+>> ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/839158a9-14d6-4c10-8173-69509e71f918)
+>> ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/373a3a34-9014-4c02-b78f-ea4d461ff441)
 
 
 
 ### Physical Hardware
 
-#### N/A
+N/A
 
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
 
-
+N/A
 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
 
-### Its always DNS...
-
-![](https://cdn.discordapp.com/attachments/882322262408179715/1151959673138843648/image.png)
-
-Had issues trying to set up the DNS, was able to ping the IP address, but was unable to access vcenter through the DNS address
-
-![](https://cdn.discordapp.com/attachments/882322262408179715/1151963796487819355/image.png)
-
-### Solution - I had to update the `nameserver` in /etc/resolv.conf as it was pointing at the wrong address. 
-
-
-### Login Struggles
-
-![unnamed](https://github.com/dthomsen116/SYS-350/assets/71229951/874e6bc4-f1b7-48cb-b924-7bf4c22ad114)
-
-I kept recieving this error when logging into the root account, and was struggling to figure out where I had gone wrong, because everything else was working. 
-
-### Solution - I was using the wrong username and instead of `root` I was meant to use `administrator@vsphere.local`
-
+> Other than a few basic hiccups, nothing to report
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
 
-### DNS
-The DNS for my super16 address is still not working. Is this an issue on my end or is it something behind the scenes causing this issue?
-### Solution
-Go to the right [link](https://super16.cyber.local/ui/#/login)🙄 
+N/A
