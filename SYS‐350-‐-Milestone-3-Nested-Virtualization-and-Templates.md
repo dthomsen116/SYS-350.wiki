@@ -133,7 +133,7 @@ N/A
 N/A
 
 ## Troubles Encountered
-**List out any issues that were encountered while working on the assignment. **
+**List out any issues that were encountered while working on the assignment.**
 
 > Other than a few basic hiccups, nothing to report
 
