@@ -5,7 +5,7 @@ Welcome to the SYS-350 wiki!
 | ------------- | ------------- | ------------- | ------------- |
 | 9/2 | **Milestone 1 - Hypervisor Setup** | [Sub Doc](https://github.com/dthomsen116/SYS-350/blob/main/Week%201/Thomsen_Milestone1.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS350-%E2%80%90-Milestone-1-%E2%80%90-Hypervisor-Setup) |
 | 9/8 | **Milestone 2 - AD, vCenter, and SSO Integration** | [Sub Doc](https://github.com/dthomsen116/SYS-350/blob/main/Week%202/Thomsen_Milestone2.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS%E2%80%90350-Milestone-2-%E2%80%90-AD,-vCenter,-and-SSO-Integration) |
-| 9/27 |**Milestone 3 - Nested Virtualization and Templates**| [Sub Doc]() | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS%E2%80%90350-%E2%80%90-Milestone-3-Nested-Virtualization-and-Templates) |
+| 9/27 |**Milestone 3 - Nested Virtualization and Templates**| [Sub Doc](https://github.com/dthomsen116/SYS-350/blob/main/Week%203/Thomsen_Milestone3.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS%E2%80%90350-%E2%80%90-Milestone-3-Nested-Virtualization-and-Templates) |
 ||||
 | N/A | N/A | [Sub Doc]() | [TJ]() |
 | N/A | N/A | [Sub Doc]() | [TJ]() |
