@@ -42,12 +42,12 @@ N/A
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
 
-N/A
+I burned a lot of time working on the presentation of the script, both on the front and back end. I added many comments along the way so that if this is to be revisited, I am not lost in what is happening within the script. Additionally, I formatted the output so that it was both visually pleasing and easy to read because honestly, that is one of my favorite parts of working with python. It is not perfect yet, however allows for altercation or additions in the future. 
 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment.**
 
-The main trouble I ran into was regarding documentation for pyvmomi. Locating the proper queries in order to have the proper output took much more research and trial and error than I feel was necessary. 
+The main trouble I ran into was regarding documentation for pyvmomi. Locating the proper queries in order to have the proper output took much more research and trial and error than I feel was necessary. Other than this, and a few sytax/python issues (I am currently taking C++ so it all got jumbled), there was not much trouble to write about. 
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
