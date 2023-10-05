@@ -26,7 +26,7 @@ Another awesome [resource](https://vthinkbeyondvm.com/pyvmomi-tutorial-how-to-ge
 
 - [Milestone Four Lab Documentation](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%204/SYS-350%20Milestone%204.1%20-%20Automation%20with%20pyvmomi.pdf)
 
-- [pyVmomi Script](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%204/Thomsen_4.1.py)
+- [pyVmomi Script Walkthrough](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%204/Thomsen_Code_Exp.mp4)
 
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
