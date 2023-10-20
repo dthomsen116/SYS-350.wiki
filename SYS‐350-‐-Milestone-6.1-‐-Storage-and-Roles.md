@@ -14,7 +14,7 @@ N/A
 
 ## Lab Documents
 
-- [Milestone Six Lab Documentation]()
+- [Milestone Six Lab Documentation](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%206/SYS-350%20Milestone%206.1%20-%20Storage%20and%20Roles.pdf)
 
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
