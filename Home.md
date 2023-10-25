@@ -8,7 +8,7 @@ Welcome to the SYS-350 wiki!
 | 9/27 |**Milestone 3 - Nested Virtualization and Templates**| [Sub Doc](https://github.com/dthomsen116/SYS-350/blob/main/Week%203/Thomsen_Milestone3.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS%E2%80%90350-%E2%80%90-Milestone-3-Nested-Virtualization-and-Templates) |
 |10/5|**Milestone 4.1 - Automation with pyvmomi**|[SubDoc](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%204/Thomsen_Milestone4.pdf)|[TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS%E2%80%90350-%E2%80%90-Milestone-4.1-%E2%80%90-Automation-with-pyvmomi)|
 | 10/20 | Milestone 6.1 - Storage and Roles | [Sub Doc](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%206/Thomsen-6.1.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS%E2%80%90350-%E2%80%90-Milestone-6.1-%E2%80%90-Storage-and-Roles) |
-| N/A | N/A | [Sub Doc]() | [TJ]() |
+| 10/25 | Milestone 7 - VMWare Review | [Sub Doc]() | [TJ]() |
 | N/A | N/A | [Sub Doc]() | [TJ]() |
 | N/A | N/A | [Sub Doc]() | [TJ]() |
 | N/A | N/A | [Sub Doc]() | [TJ]() |
