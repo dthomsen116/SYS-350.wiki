@@ -7,6 +7,19 @@ The goal of this assignment is to add new networks to the host, configure the pf
 ## Steps from the Process
 
 ### 1. Adding New Networks
+
+This was pretty straightforward and can be shown in the screenshots below. Host > Configure > Virtual Switches
+
+<img src="" alt="screenshot" width="200"/>
+<img src="" alt="screenshot" width="200"/>
+<img src="" alt="screenshot" width="200"/>
+<img src="" alt="screenshot" width="200"/>
+<img src="" alt="screenshot" width="200"/>
+<img src="" alt="screenshot" width="200"/>
+<img src="" alt="screenshot" width="200"/>
+<img src="" alt="screenshot" width="200"/>
+<img src="" alt="screenshot" width="200"/>
+
 ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/ce1fdc2d-06c1-4009-aea8-adc815fb0f75)
 
 ![image](https://github.com/dthomsen116/SYS-350/assets/71229951/1d9a050a-5cbd-4283-b8e9-5020f19b08ba)
