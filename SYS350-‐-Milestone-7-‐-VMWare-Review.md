@@ -4,6 +4,11 @@
 
 The goal of this assignment is to add new networks to the host, configure the pfSense firewall, clone server templates, configure network settings, and establish user roles and permissions.
 
+## Assignment:
+
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/f7258417-85f4-4a89-b62d-a4f34ba6e1f1)
+
+
 ## Steps from the Process
 
 ### 1. Adding New Networks
