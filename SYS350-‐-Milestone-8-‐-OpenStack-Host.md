@@ -1,6 +1,7 @@
 # Thomsen Tech Journal
 
-# Lab Doc: (HERE)[https://github.com/dthomsen116/SYS-350/blob/main/Milestone%208/SYS-350%20Milestone%208%20OpenStack%20Deploy.pdf]
+# Lab Doc: [HERE](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%208/SYS-350%20Milestone%208%20OpenStack%20Deploy.pdf)
+
 ## Stated Goal of the Assignment
 
 🔥Rather than wiping and rebuilding our esxi servers, we are going to use spare SuperMicro servers to build an xubuntu based virtualization host.We are using a GUI on xubuntu as many of the single host tools only listen on localhost and it's nice to have a browser available to usesys on the host.
