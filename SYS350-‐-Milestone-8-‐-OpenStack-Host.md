@@ -4,7 +4,7 @@
 
 ## Stated Goal of the Assignment
 
-🔥Rather than wiping and rebuilding our esxi servers, we are going to use spare SuperMicro servers to build an xubuntu based virtualization host.We are using a GUI on xubuntu as many of the single host tools only listen on localhost and it's nice to have a browser available to usesys on the host.
+🔥Rather than wiping and rebuilding our esxi servers, we are going to use spare SuperMicro servers to build an xubuntu based virtualization host.We are using a GUI on xubuntu as many of the single host tools only listen on localhost and it's nice to have a browser available to users on the host.
 
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
