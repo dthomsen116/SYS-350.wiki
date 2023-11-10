@@ -4,37 +4,59 @@
 
 ### Steps:
 1. Identify the required services.
-2. Access the service management interface.
-3. Configure the necessary settings for each service.
+2. Explore the different services.
 
 ### Commands:
-- `service1 command`
-- `service2 command`
-- `service3 command`
+- `microstack.openstack XXX list`
+> - catalog 
+> - user
+> - image
+> - network
+> - hypervisor
+
+
+### Screenshots:
+
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/01a898a8-2e47-42cd-9adb-890b9d9850f4)
+
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/670814e1-4d54-40b1-9a43-9e98bf481834)
+
 
 ## 4. Dashboard
 
 ### Steps:
-1. Navigate to the dashboard section.
-2. Explore different widgets and options available.
-3. Customize the dashboard layout as needed.
+1. Change the theme
+2. Change admin user password
+3. Navigate project and admin and identity menus
 
 ### Commands:
-- `dashboard command1`
-- `dashboard command2`
-- `dashboard command3`
+- N/A
+
+### Screenshots:
+
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/fc72063b-4a07-4185-b428-f0e87f19c0bf)
+
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/343428f7-24d3-4aa0-9329-5ee22c033285)
+
 
 ## 5. Templates
 
 ### Steps:
-1. Locate the templates section.
-2. Create a new template or modify existing ones.
-3. Ensure templates meet the required specifications.
+1. Download [Ubuntu 20.04 LTS](https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-disk-kvm.img)
+2. Create a new template image.
+
 
 ### Commands:
-- `template command1`
-- `template command2`
-- `template command3`
+- `$ openstack image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/focal-server-cloudimg-amd64-disk-kvm.img --private ubuntu-focal`
+- `$ openstack flavor create --ram 1024 --disk 10 --vcpus 1 myflavor`
+
+
+### Screenshots:
+
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/a26e54e6-9a7c-4ef6-8d12-b117ee4b6e8d)
+
+![image](https://github.com/dthomsen116/SYS-350/assets/71229951/ad88d722-bc32-4697-aad0-4a6577b99af4)
+
 
 ## 6. Identities
 
@@ -48,6 +70,9 @@
 - `identity command2`
 - `identity command3`
 
+### Screenshots:
+
+
 ## 7. Multi-tenancy
 
 ### Steps:
@@ -59,6 +84,9 @@
 - `multi-tenancy command1`
 - `multi-tenancy command2`
 - `multi-tenancy command3`
+
+### Screenshots:
+
 
 ## 8. Network
 
@@ -72,6 +100,9 @@
 - `network command2`
 - `network command3`
 
+### Screenshots:
+
+
 ## 9. Instances
 
 ### Steps:
@@ -83,3 +114,6 @@
 - `instance command1`
 - `instance command2`
 - `instance command3`
+
+### Screenshots:
+
