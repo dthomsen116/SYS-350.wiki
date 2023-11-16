@@ -1,5 +1,5 @@
 # Thomsen Tech Journal 
-## Worked with [Robbie Segee]()
+## Worked with [Robbie Segee](https://github.com/RobertSegee)
 
 # Table of Contents
 
