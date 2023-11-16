@@ -11,7 +11,7 @@ Welcome to the SYS-350 wiki!
 | 10/25 | Milestone 7 - VMWare Review | N/A | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS350-%E2%80%90-Milestone-7-%E2%80%90-VMWare-Review) |
 | N/A | Milestone 8 - OpenStack Host | [Sub Doc](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%208/Thomsen_Segee-Milestone-8.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS350-%E2%80%90-Milestone-8-%E2%80%90-OpenStack-Host) |
 | N/A | N/A | [Sub Doc]() | [TJ]() |
-| N/A | N/A | [Sub Doc]() | [TJ]() |
+| N/A | N/A | [Milestone 10 - OpenStack and Windows]() | [TJ]() |
 | N/A | N/A | [Sub Doc]() | [TJ]() |
 | N/A | N/A | [Sub Doc]() | [TJ]() |
 | N/A | N/A | [Sub Doc]() | [TJ]() |
