@@ -1,4 +1,5 @@
-# Tech Journal SYS 350
+# Thomsen Tech Journal
+## Worked with [Robbie Segee](github.com/RobertSegee)
 
 ## 3. Services
 
