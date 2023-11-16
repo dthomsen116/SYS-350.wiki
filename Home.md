@@ -10,8 +10,8 @@ Welcome to the SYS-350 wiki!
 | 10/20 | Milestone 6.1 - Storage and Roles | [Sub Doc](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%206/Thomsen-6.1.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS%E2%80%90350-%E2%80%90-Milestone-6.1-%E2%80%90-Storage-and-Roles) |
 | 10/25 | Milestone 7 - VMWare Review | N/A | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS350-%E2%80%90-Milestone-7-%E2%80%90-VMWare-Review) |
 | N/A | Milestone 8 - OpenStack Host | [Sub Doc](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%208/Thomsen_Segee-Milestone-8.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS350-%E2%80%90-Milestone-8-%E2%80%90-OpenStack-Host) |
-| N/A | N/A | [Sub Doc]() | [TJ]() |
-| N/A | N/A | [Milestone 10 - OpenStack and Windows]() | [TJ]() |
+| 11/9 | N/A | [Sub Doc]() | [TJ]() |
+| 11/16 | Milestone 10 - OpenStack and Windows | [Milestone 10 - OpenStack and Windows](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%2010/SYS-350%20Milestone%2010%20-%20OpenStack%20and%20Windows.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS350-%E2%80%90-Milestone-10-%E2%80%90-OpenStack-and-Windows) |
 | N/A | N/A | [Sub Doc]() | [TJ]() |
 | N/A | N/A | [Sub Doc]() | [TJ]() |
 | N/A | N/A | [Sub Doc]() | [TJ]() |
