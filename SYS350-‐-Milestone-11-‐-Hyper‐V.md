@@ -1,5 +1,7 @@
 # Thomsen Tech Journal
 
+# Lab Doc : [Here](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%2011/SYS-350%20Milestone%2011%20-%20Hyper%20V.pdf)
+
 # Table of Contents
 
 1. [Stated Goal of the Assignment](#stated-goal-of-the-assignment)
