@@ -14,7 +14,7 @@ Welcome to the SYS-350 wiki!
 | 11/16 | Milestone 10 - OpenStack and Windows | [Sub Doc](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%2010/SYS-350%20Milestone%2010%20-%20OpenStack%20and%20Windows.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS350-%E2%80%90-Milestone-10-%E2%80%90-OpenStack-and-Windows) |
 | 11/30 | Milestone 11 ‐ Hyper‐V | [Sub Doc](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%2011/Thomsen_SYS-350%20Milestone%2011%20-%20Hyper%20V.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS350-%E2%80%90-Milestone-11-%E2%80%90-Hyper%E2%80%90V) |
 | 12/1 | Milestone 12 - HyperV - Linked Clones and Automation 1 | [Sub Doc](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%2012/Thomsen_12.pdf) | [TJ](https://github.com/dthomsen116/SYS-350/wiki/SYS350-%E2%80%90-Milestone-12-%E2%80%90-HyperV-%E2%80%90-Linked-Clones-and-Automation-1) |
-| N/A | N/A | [Sub Doc]() | [TJ]() |
+| 12/14 | Milestone 13 - Automating Hyper-V | [Code](https://github.com/dthomsen116/SYS-350/blob/main/Milestone%2013/main.ps1) |  |
 
 
 
